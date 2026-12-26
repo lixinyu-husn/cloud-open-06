@@ -1,0 +1,28 @@
+{
+  "id": "qqgrp-closed2-20261226",
+  "status": "ok",
+  "started_at": "2026-12-26T02:45:08+00:00",
+  "finished_at": "2026-12-26T02:45:17+00:00",
+  "duration_sec": 8.46,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "entry",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "closed_probe2.json",
+      "bytes": 16254
+    },
+    {
+      "path": "closed_probe2.py",
+      "bytes": 8240
+    }
+  ],
+  "stdout_tail": "DIRECT 白纸Robot 200 \nPAGE 千鱼QQ群搜索与批量加群专家 200 cands 0 sample False\nPAGE 小烤包2014QQ批量自动加群 200 cands 0 sample False\nPAGE 戈壁QQ自动批量加群加好友 200 cands 0 sample False\nPAGE 阿杰模拟加群软件 200 cands 0 sample False\nPAGE 天缘QQ批量加群软件 200 cands 0 sample False\nPAGE 十二路QQ批量加群软件 200 cands 0 sample False\nPAGE 精软QQ批量加群软件 200 cands 0 sample False\nPAGE 易信QQ批量加群工具 200 cands 0 sample False\nPAGE 随风QQ全自动加群 200 cands 0 sample False\nPAGE 小汉堡免费批量QQ加群 200 cands 0 sample False\nDONE -> /home/runner/work/cloud-open-06/cloud-open-06/results/qqgrp-closed2-20261226/closed_probe2.json\n",
+  "exit_code": 0
+}
