@@ -1,0 +1,21 @@
+{
+  "key_id": "K24",
+  "generation": 1,
+  "salt": "8b800a828582168f6760d2a996b58c59",
+  "owner_name": "wxl",
+  "owner_uid": "d1fff612-937d-4b03-b6d0-eb0bfb0ad8f5",
+  "base_fp": "cebfb0573447",
+  "server_repo": "lixinyu-husn/cloud-open-06",
+  "envelope": "keys/K24-gen1.enc",
+  "cron": "23 */2 * * *",
+  "concurrency_group": "eternal-K24",
+  "triad_group": "T08",
+  "triad_role": "C",
+  "peers": [
+    "K22",
+    "K23",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
