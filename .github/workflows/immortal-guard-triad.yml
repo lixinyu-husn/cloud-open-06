@@ -35,7 +35,7 @@ jobs:
         run: python guardian_triad.py --basket B06 --role A --source cloud
 
   guardian_b:
-    name: 'Guardian B (windows)'
+    name: 'Guardian B (ubuntu-24.04)'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -51,7 +51,7 @@ jobs:
 
   guardian_c:
     name: 'Guardian C (macos)'
-    runs-on: windows-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
