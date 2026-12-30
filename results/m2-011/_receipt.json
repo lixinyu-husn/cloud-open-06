@@ -1,9 +1,9 @@
 {
   "id": "m2-011",
   "status": "ok",
-  "started_at": "2026-12-30T12:51:50+00:00",
-  "finished_at": "2026-12-30T12:51:50+00:00",
-  "duration_sec": 0.01,
+  "started_at": "2026-12-30T12:52:22+00:00",
+  "finished_at": "2026-12-30T12:52:35+00:00",
+  "duration_sec": 12.79,
   "runner": "github-actions",
   "runner_os": "posix",
   "payload": {
@@ -14,10 +14,14 @@
   },
   "files": [
     {
+      "path": "CC_SHARD.jsonl.gz",
+      "bytes": 97516327
+    },
+    {
       "path": "job.py",
-      "bytes": 26
+      "bytes": 1277
     }
   ],
-  "stdout_tail": "API_PUSH_PROBE_OK\n",
+  "stdout_tail": "SHARD_DONE CC-MAIN-2021-39 1191872\n",
   "exit_code": 0
 }
