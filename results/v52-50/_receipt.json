@@ -1,0 +1,23 @@
+{
+  "id": "v52-50",
+  "status": "failed",
+  "started_at": "2026-12-30T03:32:27+00:00",
+  "finished_at": "2026-12-30T03:32:27+00:00",
+  "duration_sec": 0.07,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 10917
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-06/cloud-open-06/results/v52-50/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"software_tuna_mirror\", \"category\": \"software\", \"base\": \"https://mirrors.tuna.tsinghua.edu.cn/\", \"kind\": \"html_regex\", \"path\": \"\", \"regex\": \"href=\\\"([A-Za-z0-9_.+-]+)/\\\"\", \"fields\": {}, \"queries\": [\"mirror\"], \"pages\": 1, \"cloud\": true, \"bot\": false, \"prefix\": \"https://mirrors.tuna.tsinghua.edu.cn/\", \"opts\": {}, \"note\": \"v51 403，云端重试\"}\n                                                                                                                                                                                                                                                            ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
