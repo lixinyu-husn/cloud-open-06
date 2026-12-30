@@ -1,11 +1,11 @@
-name: Immortal Guardian Triad B02 (3 guardians, basket-isolated, cross-triangle repair)
+name: Immortal Guardian Triad B06 (3 guardians, basket-isolated, cross-triangle repair)
 
 on:
   push:
     paths:
       - 'state/guardian_trigger/**'
   schedule:
-    - cron: '3,23,43 * * * *'
+    - cron: '15,35,55 * * * *'
   workflow_dispatch:
     inputs:
       reason:
@@ -18,12 +18,27 @@ permissions:
   actions: write
 
 concurrency:
-  group: immortal-guard-triad-B02
+  group: immortal-guard-triad-B06
   cancel-in-progress: false
 
 jobs:
   guardian_a:
     name: 'Guardian A (ubuntu)'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Guard all keepalive projects + triad siblings + cross-triangle repair
+        env:
+          GUARDIAN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python guardian_triad.py --basket B06 --role A --source cloud
+
+  guardian_b:
+    name: 'Guardian B (ubuntu)'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -35,25 +50,10 @@ jobs:
         env:
           GUARDIAN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python guardian_triad.py --basket B02 --role A --source cloud
-
-  guardian_b:
-    name: 'Guardian B (ubuntu-24.04)'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Guard all keepalive projects + triad siblings + cross-triangle repair
-        env:
-          GUARDIAN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python guardian_triad.py --basket B02 --role B --source cloud
+        run: python guardian_triad.py --basket B06 --role B --source cloud
 
   guardian_c:
-    name: 'Guardian C (macos)'
+    name: 'Guardian C (ubuntu)'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -65,4 +65,4 @@ jobs:
         env:
           GUARDIAN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python guardian_triad.py --basket B02 --role C --source cloud
+        run: python guardian_triad.py --basket B06 --role C --source cloud
