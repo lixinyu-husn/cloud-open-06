@@ -1,0 +1,76 @@
+{
+ "role": "TRIAD-B10-B",
+ "basket": "B10",
+ "triad": "B10",
+ "guardian_role": "B",
+ "repo": "lixinyu-husn/cloud-open-06",
+ "status": "alive",
+ "source": "cloud",
+ "at": "2026-12-30T02:01:01+00:00",
+ "runner_os": "windows-latest",
+ "triangle_size": 3,
+ "guardians_per_project": 60,
+ "guard_count": 60,
+ "guarded_projects": [],
+ "guarded_project_count": 0,
+ "auto_24h_discovery": {
+  "enabled": true,
+  "scope": "all active scheduled 24h tasks",
+  "enrolled_this_run": []
+ },
+ "sibling_roles": [
+  "A",
+  "C"
+ ],
+ "stage_health": {
+  "checked": 0,
+  "healthy": 0,
+  "dead": [],
+  "repaired": [
+   null
+  ],
+  "stage_kinds": [
+   "DISCOVER",
+   "SCHEDULE",
+   "EXECUTE",
+   "CHECK",
+   "REPAIR",
+   "HEARTBEAT",
+   "ISOLATE"
+  ]
+ },
+ "checks": [],
+ "repair_receipts": [
+  {
+   "type": "triad_sibling",
+   "target": "A",
+   "result": "repaired",
+   "workflow_rebuilt": false
+  },
+  {
+   "type": "triad_sibling",
+   "target": "C",
+   "result": "cooldown"
+  },
+  {
+   "type": "triad_sibling",
+   "result": "dispatch_failed",
+   "code": 404
+  },
+  {
+   "type": "cross_triangle",
+   "target": "B09",
+   "result": "cooldown"
+  }
+ ],
+ "isolation": {
+  "independent_repo": true,
+  "independent_state_namespace": true,
+  "runner_pool_split": true,
+  "cron_staggered": true,
+  "cross_triangle_repair_capable": true
+ },
+ "forbidden_wb_process_touched": false,
+ "wb_credit_touched": false,
+ "paid_model_touched": false
+}
